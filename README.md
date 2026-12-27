@@ -42,12 +42,3 @@
 </p>
 
 ---
-
-## **GitHub Stats**
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Hamza-Bhatti07&theme=tokyonight&hide_border=true" height="160"/>
-</p>
-
-
----
-
